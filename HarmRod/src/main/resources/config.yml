@@ -1,0 +1,11 @@
+# HarmRod settings. After editing, type /harmrod reload in game (or restart).
+
+splash-count: 350      # splash potions of Harming II (350 of 430 = 81.4%)
+lingering-count: 80    # lingering potions of Harming II
+radius: 30.0           # how far the circle reaches from the spot you look at (blocks)
+ring-spacing: 2.0      # distance between rings (smaller = more rings, tighter)
+height: 40.0           # how high above the target the potions start
+dome-rise: 8.0         # outer rings start this much higher (bowl shape like the picture), 0 = flat
+fall-speed: 1.0        # how fast they drop (straight down)
+max-range: 150.0       # how far away you can aim
+credit-shooter: true   # true = kills count as yours (and you can be hit too if you stand under it)

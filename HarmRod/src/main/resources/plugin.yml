@@ -1,0 +1,13 @@
+name: HarmRod
+version: 1.0.0
+main: dev.harmrod.HarmRodPlugin
+api-version: '1.21'
+description: One-use fishing rod that rains Harming II potions in rings.
+commands:
+  harmrod:
+    description: Gives you the Harm Rod (1 use). "/harmrod reload" reloads the config.
+    usage: /harmrod
+permissions:
+  harmrod.give:
+    description: Allows /harmrod
+    default: op
